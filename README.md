@@ -3,4 +3,4 @@
 - 🌱 I'm continuously learning and exploring new technologies to build impactful solutions.  
 - 💞️ I'm open to collaborating on AI, ML, Data Analytics, and Full-Stack projects.  
 - ✍️ Medium: https://medium.com/@kameshari2002  
-- 📫 Email: kameshari2002@gmail.com  
+- 📫 Email: kameshari2002@gmail.com
